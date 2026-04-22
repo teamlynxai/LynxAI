@@ -1,0 +1,2 @@
+# LynxAI
+LynxAI Desktop Application
